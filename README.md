@@ -29,7 +29,6 @@ Through this portfolio, I document my journey in AI Automation, showcasing the s
 ### Connect With Me
 
 - 💼 LinkedIn: [https://www.linkedin.com/in/heba-n-ismail-b836b2377/]
-- 🌐 Portfolio: [https://heba-portfolio.lovable.app/]
 - 📧 Email: [hebanedal608@gmail.com]
 - 🐙 GitHub: [https://github.com/heba-nedal]
 
