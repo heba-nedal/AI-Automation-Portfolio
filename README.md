@@ -87,7 +87,7 @@ n8n, Telegram Bot API, Supabase, PostgreSQL, OpenAI, JavaScript.
 
 Designed and implemented an automation workflow connecting kindergarten staff, administrators, parents, and database operations.
 
-🔗 [View Project](./08-engineer-the-right-solution/)
+🔗 [View Project](./08-Solution-Engineering/Independent-Project/)
 
 ---
 
@@ -105,7 +105,7 @@ Lovable, Supabase, AI Integration.
 
 Worked on building the application, integrating its backend services, and testing its main features and user flows.
 
-🔗 [View Project](./02-build-the-system/)
+🔗 [View Project](./03-Evaluation-&-Diagnostic-Thinking/Independent-Project/)
 
 ---
 
