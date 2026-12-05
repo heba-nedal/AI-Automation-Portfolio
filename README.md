@@ -31,7 +31,7 @@ Through this portfolio, I document my journey in AI Automation, showcasing the s
 - 💼 LinkedIn: [https://www.linkedin.com/in/heba-n-ismail-b836b2377/]
 - 🌐 Portfolio: [https://heba-portfolio.lovable.app/]
 - 📧 Email: [hebanedal608@gmail.com]
-- 🐙 GitHub: [[Add GitHub Profile URL](https://github.com/heba-nedal)]
+- 🐙 GitHub: [https://github.com/heba-nedal]
 
 ---
 
@@ -87,7 +87,7 @@ n8n, Telegram Bot API, Supabase, PostgreSQL, OpenAI, JavaScript.
 
 Designed and implemented an automation workflow connecting kindergarten staff, administrators, parents, and database operations.
 
-🔗 [View Project](./08-Solution-Engineering/Independent-Project/)
+🔗 [View Project](./08-Solution%20Engineering/Independent-Project)
 
 ---
 
@@ -105,25 +105,7 @@ Lovable, Supabase, AI Integration.
 
 Worked on building the application, integrating its backend services, and testing its main features and user flows.
 
-🔗 [View Project](./03-Evaluation-&-Diagnostic-Thinking/Independent-Project/)
-
----
-
-### ⭐ Project 03 — PlanCraft AI
-
-**What it solves:**
-
-An AI-powered project that helps users organize and plan their work through an intelligent application experience.
-
-**Tools:**
-
-Lovable, AI-powered application development.
-
-**My role:**
-
-Worked on designing and building an AI-powered application as part of my practical learning journey.
-
-🔗 [View Project](./02-build-the-system/)
+🔗 [View Project](./03-Evaluation%20&%20Diagnostic%20Thinking/Independent-Project/)
 
 ---
 
@@ -143,13 +125,13 @@ I learned how to understand real-world work, decompose processes, identify input
 
 **Type:** Guided Project
 
-🔗 [View Project](./01-process-and-data/course-project)
+🔗 [View Project](./01-Process%20%26%20Data%20Thinking/Course-Project/)
 
 #### 02 — Independent Project
 
 **Type:** Independent Project
 
-🔗 [View Project](./01-process-and-data/independent-project)
+🔗 [View Project](./01-Process%20%26%20Data%20Thinking/Independent-Project/)
 
 ---
 
@@ -163,17 +145,17 @@ I learned how to transform a problem into a system and use AI-powered tools to d
 
 ### Projects
 
-#### 01 — Tiny Wins
+#### 01 — Course Project
 
 **Type:** Course Project
 
-🔗 [View Project](./02-build-the-system/course-project)
+🔗 [View Project](./02-System%20Thinking/Course-Project/)
 
-#### 02 — PlanCraft AI
+#### 02 — Independent Project
 
 **Type:** Independent Project
 
-🔗 [View Project](./02-build-the-system/independent-project)
+🔗 [View Project](./02-System%20Thinking/Independent-Project/)
 
 ---
 
@@ -191,13 +173,13 @@ I learned how to test AI-powered systems, identify failures, evaluate outputs, a
 
 **Type:** Guided Project
 
-🔗 [View Project](./03-prove-it-works/course-project)
+🔗 [View Project](./03-Evaluation%20%26%20Diagnostic%20Thinking/Course-Project/)
 
 #### 02 — Independent Project
 
 **Type:** Independent Project
 
-🔗 [View Project](./03-prove-it-works/independent-project)
+🔗 [View Project](./03-Evaluation%20%26%20Diagnostic%20Thinking/Independent-Project/)
 
 ---
 
@@ -211,17 +193,17 @@ I learned how AI systems can work with external knowledge and how to design solu
 
 ### Projects
 
-#### 01 — AI Knowledge Assistant
+#### 01 — Course Project
 
 **Type:** Guided Project
 
-🔗 [View Project](./04-ground-its-knowledge/course-project)
+🔗 [View Project](./04-Grounding%20Thinking/Course-Project/)
 
 #### 02 — Independent Project
 
 **Type:** Independent Project
 
-🔗 [View Project](./04-ground-its-knowledge/independent-project)
+🔗 [View Project](./04-Grounding%20Thinking/Independent-Project/)
 
 ---
 
@@ -239,13 +221,13 @@ I learned when an Agent is appropriate, how AI can make decisions, and how to ke
 
 **Type:** Guided Project
 
-🔗 [View Project](./05-control-its-agency/course-project)
+🔗 [View Project](./05-Agent%20%26%20Decision%20Thinking/Course-Project/)
 
 #### 02 — Independent Project
 
 **Type:** Independent Project
 
-🔗 [View Project](./05-control-its-agency/independent-project)
+🔗 [View Project](./05-Agent%20%26%20Decision%20Thinking/Independent-Project/)
 
 ---
 
@@ -263,13 +245,7 @@ I learned how AI-powered systems communicate with external applications, service
 
 **Type:** Guided Project
 
-🔗 [View Project](./06-connect-it-to-the-world/course-project)
-
-#### 02 — Independent Project
-
-**Type:** Independent Project
-
-🔗 [View Project](./06-connect-it-to-the-world/independent-project)
+🔗 [View Project](./06-Automation%20%26%20Integration%20Thinking/Course-Project/)
 
 ---
 
@@ -287,13 +263,7 @@ I learned how to design AI-powered systems that handle errors, unexpected inputs
 
 **Type:** Guided Project
 
-🔗 [View Project](./07-make-it-reliable/course-project)
-
-#### 02 — Independent Project
-
-**Type:** Independent Project
-
-🔗 [View Project](./07-make-it-reliable/independent-project)
+🔗 [View Project](./07-Reliability%20%26%20Production%20Thinking/Course-Project/)
 
 ---
 
@@ -319,7 +289,7 @@ It automates children's absence notifications, uses AI to improve daily notes be
 
 **Tools:** n8n, Telegram Bot API, Supabase, PostgreSQL, OpenAI, JavaScript.
 
-🔗 [View Project](./08-engineer-the-right-solution/)
+🔗 [View Project](./08-Solution%20Engineering/Independent-Project)
 
 ---
 
