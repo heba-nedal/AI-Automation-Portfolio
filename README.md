@@ -8,11 +8,13 @@
 
 ## 👩‍💻 About Me
 
-Hi, I'm **[Your Name]**.
+Hi, I'm **Heba N. Ismail**.
 
-I am a **[Your Professional Title]** interested in building AI-powered solutions that solve real-world problems and create meaningful impact.
+I am a **Backend Software Engineer specializing in Laravel**, with a growing focus on AI Automation and AI-powered solutions.
 
-Through this portfolio, I document the systems and solutions I design and build throughout my AI Automation journey.
+I am interested in building practical technology that solves real-world problems, improves workflows, and creates meaningful impact.
+
+Through this portfolio, I document my journey in AI Automation, showcasing the systems and solutions I design, build, test, and improve.
 
 ### My Focus
 
@@ -21,14 +23,15 @@ Through this portfolio, I document the systems and solutions I design and build 
 - Workflow Automation
 - AI Applications
 - AI Agents
+- Backend Development
 - Human-Centered Technology
 
 ### Connect With Me
 
-- 💼 LinkedIn: [Your LinkedIn]
-- 🌐 Portfolio: [Your Portfolio]
-- 📧 Email: [Your Email]
-- 🐙 GitHub: [Your GitHub]
+- 💼 LinkedIn: [https://www.linkedin.com/in/heba-n-ismail-b836b2377/]
+- 🌐 Portfolio: [https://heba-portfolio.lovable.app/]
+- 📧 Email: [hebanedal608@gmail.com]
+- 🐙 GitHub: [[Add GitHub Profile URL](https://github.com/heba-nedal)]
 
 ---
 
@@ -42,73 +45,85 @@ My approach throughout this portfolio is:
 
 **Understand → Design → Build → Debug → Explain → Improve**
 
+I believe that effective AI engineering requires more than using AI tools. It requires understanding the problem, making informed design decisions, evaluating results, and taking responsibility for the final solution.
+
 ---
 
 # 🎯 Portfolio Overview
 
 This repository contains the projects I developed throughout the **AI Automation Course**.
 
-The projects demonstrate my progression from understanding real-world work to designing and building AI-powered systems.
+The projects demonstrate my progression from understanding real-world work to designing, building, testing, and engineering AI-powered systems.
 
 | Unit | Capability | Projects | Status |
-|---|---|---|---|
-| U1 | Process & Data Thinking | 2 Projects | ⬜ |
-| U2 | AI-Powered Solution Building | 2 Projects | ⬜ |
-| U3 | Quality Thinking | 2 Projects | ⬜ |
-| U4 | Knowledge Grounding | 2 Projects | ⬜ |
-| U5 | Agent & Decision Thinking | 2 Projects | ⬜ |
-| U6 | Integration Thinking | 2 Projects | ⬜ |
-| U7 | Reliability Thinking | 2 Projects | ⬜ |
-| U8 | Solution Engineering | 2 Projects | ⬜ |
+|---|---|---:|---|
+| U1 | Process & Data Thinking | 2 Projects | Completed |
+| U2 | System Thinking | 2 Projects | Completed |
+| U3 | Evaluation & Diagnostic Thinking | 2 Projects | Completed |
+| U4 | Grounding Thinking | 2 Projects | Completed |
+| U5 | Agent & Decision Thinking | 2 Projects | Completed |
+| U6 | Automation & Integration Thinking | 2 Projects | Completed |
+| U7 | Reliability & Production Thinking | 1 Project | Completed |
+| U8 | Solution Engineering | 1 Project | Completed |
+| U9 | Final Project | 1 Project | Completed |
 
 ---
 
 # ⭐ Featured Projects
 
-> My strongest projects will be highlighted here after completing the course.
+My featured projects highlight practical solutions that demonstrate my ability to understand problems, design systems, and implement AI-powered automation.
 
-### ⭐ Project 01 — [Project Name]
+### ⭐ Project 01 — KinderLink
 
-**What it solves:**  
-[Short description]
+**What it solves:**
 
-**Tools:**  
-[Tools]
+Automates communication between kindergartens and parents by handling children's absence notifications, AI-assisted daily notes, and administrative announcement approvals.
 
-**My role:**  
-[What I designed/built]
+**Tools:**
 
-🔗 [View Project](./path-to-project)
+n8n, Telegram Bot API, Supabase, PostgreSQL, OpenAI, JavaScript.
 
----
+**My role:**
 
-### ⭐ Project 02 — [Project Name]
+Designed and implemented an automation workflow connecting kindergarten staff, administrators, parents, and database operations.
 
-**What it solves:**  
-[Short description]
-
-**Tools:**  
-[Tools]
-
-**My role:**  
-[What I designed/built]
-
-🔗 [View Project](./path-to-project)
+🔗 [View Project](./08-engineer-the-right-solution/)
 
 ---
 
-### ⭐ Project 03 — [Project Name]
+### ⭐ Project 02 — Tiny Wins
 
-**What it solves:**  
-[Short description]
+**What it solves:**
 
-**Tools:**  
-[Tools]
+A personal growth application that helps users document achievements, track progress, and visualize their personal development.
 
-**My role:**  
-[What I designed/built]
+**Tools:**
 
-🔗 [View Project](./path-to-project)
+Lovable, Supabase, AI Integration.
+
+**My role:**
+
+Worked on building the application, integrating its backend services, and testing its main features and user flows.
+
+🔗 [View Project](./02-build-the-system/)
+
+---
+
+### ⭐ Project 03 — PlanCraft AI
+
+**What it solves:**
+
+An AI-powered project that helps users organize and plan their work through an intelligent application experience.
+
+**Tools:**
+
+Lovable, AI-powered application development.
+
+**My role:**
+
+Worked on designing and building an AI-powered application as part of my practical learning journey.
+
+🔗 [View Project](./02-build-the-system/)
 
 ---
 
@@ -124,13 +139,13 @@ I learned how to understand real-world work, decompose processes, identify input
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — Course Project
 
 **Type:** Guided Project
 
 🔗 [View Project](./01-process-and-data/course-project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Independent Project
 
 **Type:** Independent Project
 
@@ -144,17 +159,17 @@ I learned how to understand real-world work, decompose processes, identify input
 
 **AI-Powered Solution Building**
 
-I learned how to transform a problem into a system and use AI-powered tools to design and build an AI-powered application.
+I learned how to transform a problem into a system and use AI-powered tools to design and build AI-powered applications.
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — Tiny Wins
 
-**Type:** Guided Project
+**Type:** Course Project
 
 🔗 [View Project](./02-build-the-system/course-project)
 
-#### 02 — [Independent Project Name]
+#### 02 — PlanCraft AI
 
 **Type:** Independent Project
 
@@ -172,13 +187,13 @@ I learned how to test AI-powered systems, identify failures, evaluate outputs, a
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — Course Project
 
 **Type:** Guided Project
 
 🔗 [View Project](./03-prove-it-works/course-project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Independent Project
 
 **Type:** Independent Project
 
@@ -202,7 +217,7 @@ I learned how AI systems can work with external knowledge and how to design solu
 
 🔗 [View Project](./04-ground-its-knowledge/course-project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Independent Project
 
 **Type:** Independent Project
 
@@ -220,13 +235,13 @@ I learned when an Agent is appropriate, how AI can make decisions, and how to ke
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — Course Project
 
 **Type:** Guided Project
 
 🔗 [View Project](./05-control-its-agency/course-project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Independent Project
 
 **Type:** Independent Project
 
@@ -244,13 +259,13 @@ I learned how AI-powered systems communicate with external applications, service
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — Course Project
 
 **Type:** Guided Project
 
 🔗 [View Project](./06-connect-it-to-the-world/course-project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Independent Project
 
 **Type:** Independent Project
 
@@ -268,13 +283,13 @@ I learned how to design AI-powered systems that handle errors, unexpected inputs
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — Course Project
 
 **Type:** Guided Project
 
 🔗 [View Project](./07-make-it-reliable/course-project)
 
-#### 02 — [Independent Project Name]
+#### 02 — Independent Project
 
 **Type:** Independent Project
 
@@ -292,49 +307,67 @@ I learned how to choose the right solution for a real-world problem by consideri
 
 ### Projects
 
-#### 01 — [Course Project Name]
+#### 01 — KinderLink: Kindergarten Communication Automation
 
-**Type:** Guided Project
+**Type:** Practical Project
 
-🔗 [View Project](./08-engineer-the-right-solution/course-project)
+**Description:**
 
-#### 02 — [Independent Project Name]
+KinderLink is an automation system designed to improve communication between kindergarten staff and parents.
 
-**Type:** Independent Project
+It automates children's absence notifications, uses AI to improve daily notes before sending them to parents, and provides an administrative approval process for announcements.
 
-🔗 [View Project](./08-engineer-the-right-solution/independent-project)
+**Tools:** n8n, Telegram Bot API, Supabase, PostgreSQL, OpenAI, JavaScript.
+
+🔗 [View Project](./08-engineer-the-right-solution/)
 
 ---
 
 # 🛠️ Technical Toolkit
 
-Tools and technologies I worked with throughout the course:
+Tools and technologies I worked with throughout my learning journey:
 
 ### AI & Automation
 
 - AI Automation
-- LLMs
+- Large Language Models (LLMs)
 - AI Agents
 - Workflow Automation
 - Prompt Engineering
+- AI-Powered Decision Making
 
 ### AI-Powered Application Building
 
-- AI App Builders
 - Lovable
 - Supabase
+- AI App Builders
+- Authentication
+- Database Integration
 
 ### Automation & Integration
 
+- n8n
 - Zapier
 - APIs
 - Webhooks
+- Telegram Bot API
 - External Services
 
-### Other Tools
+### Backend & Development
 
+- PHP
+- Laravel
+- JavaScript
+- PostgreSQL
+- REST APIs
+
+### Development & Collaboration
+
+- Git
 - GitHub
-- [Add your tools]
+- Postman
+- Testing & Debugging
+- Technical Documentation
 
 ---
 
@@ -345,25 +378,25 @@ My progression throughout the course:
 ```text
 U1
 Understand the Work
-        ↓
+       ↓
 U2
 Build the System
-        ↓
+       ↓
 U3
 Prove It Works
-        ↓
+       ↓
 U4
 Ground Its Knowledge
-        ↓
+       ↓
 U5
 Control Its Agency
-        ↓
+       ↓
 U6
 Connect It to the World
-        ↓
+       ↓
 U7
 Make It Reliable
-        ↓
+       ↓
 U8
 Engineer the Right Solution
 ```
@@ -376,20 +409,20 @@ Throughout the course, I learned that building with AI is not simply about gener
 
 It is about:
 
-- Understanding the real problem
-- Designing before building
-- Choosing the right level of automation
-- Knowing where AI should and should not be used
-- Controlling AI behavior
-- Testing assumptions
-- Handling failure
-- Connecting systems
-- Evaluating results
-- Improving continuously
+- Understanding the real problem before choosing a solution.
+- Designing before building.
+- Choosing the right level of automation.
+- Knowing where AI should and should not be used.
+- Controlling AI behavior and decision-making.
+- Testing assumptions and evaluating outputs.
+- Handling errors and unexpected situations.
+- Connecting different systems and services.
+- Considering security and reliability.
+- Improving solutions continuously.
 
 ### My Most Important Lesson
 
-> **[Write your own most important lesson from the course.]**
+> **The real value of AI Automation is not in using the most advanced AI tools, but in engineering the right solution for the actual problem.**
 
 ---
 
@@ -397,13 +430,16 @@ It is about:
 
 This repository will continue to grow beyond the course.
 
-Future projects, experiments, and AI-powered solutions will be added here as I continue developing my skills.
+I plan to add more projects, experiments, and AI-powered solutions as I continue developing my engineering skills.
 
-### Future Projects
+### Future Areas of Exploration
 
-- [Project]
-- [Project]
-- [Project]
+- Advanced AI Agents
+- RAG-Based Applications
+- Intelligent Workflow Automation
+- AI-Powered Business Solutions
+- Backend Systems & API Integrations
+- Production-Ready AI Applications
 
 ---
 
@@ -411,14 +447,14 @@ Future projects, experiments, and AI-powered solutions will be added here as I c
 
 | Area | Progress |
 |---|---|
-| Process & Data | ⬜ |
-| System Building | ⬜ |
-| Quality | ⬜ |
-| Knowledge | ⬜ |
-| Agency | ⬜ |
-| Integration | ⬜ |
-| Reliability | ⬜ |
-| Solution Engineering | ⬜ |
+| Process & Data | Completed |
+| System Building | Completed |
+| Quality | Completed |
+| Knowledge | Completed |
+| Agency | Completed |
+| Integration | Completed |
+| Reliability | Completed |
+| Solution Engineering | Completed |
 
 ---
 
@@ -426,14 +462,27 @@ Future projects, experiments, and AI-powered solutions will be added here as I c
 
 This repository was developed as part of my journey through an **AI Automation Course**.
 
-The projects are presented as documented engineering work, including the problem, solution, tools, design decisions, implementation, testing, evidence, and lessons learned.
+The projects are presented as documented engineering work, including:
+
+- Problem Definition
+- Solution Design
+- Architecture
+- Tools & Technologies
+- Implementation
+- Testing & Debugging
+- Evidence & Results
+- Engineering Decisions
+- Lessons Learned
+- Future Improvements
+
+The goal is not simply to showcase finished applications, but to demonstrate the thinking and engineering process behind building useful AI-powered solutions.
 
 ---
 
 ## 👩‍💻 Author
 
-**[Your Name]**
+**Heba Nedal**
 
-AI Automation | AI-Powered Solutions | Human-Centered Innovation
+Backend Software Engineer | AI Automation | AI-Powered Solutions
 
-[LinkedIn] · [GitHub] · [Portfolio]
+[LinkedIn](https://www.linkedin.com/in/heba-n-ismail-b836b2377/) · [GitHub](https://github.com/heba-nedal)
